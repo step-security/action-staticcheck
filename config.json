@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "reviewdog/action-staticcheck",
+    "synced_tag": "v1.33.0",
+    "synced_commit": "c89a7974f4e093793ddc32bba79de7ac9345060f",
+    "archived": false
+  }
+}
